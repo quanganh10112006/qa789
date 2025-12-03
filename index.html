@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="vi">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Trang chính — Gallery</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Skip link: chỉ xuất hiện khi được focus -->
+    <a href="#main" class="skip-link">Chuyển đến Nội dung chính</a>
+
+    <header class="site-header">
+        <nav class="main-nav">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        <h1 class="site-title">Bộ sưu tập ảnh</h1>
+    </header>
+
+    <main id="main" class="grid-page">
+        <section class="intro">
+            <h2>Xin chào!</h2>
+            <p>Đây là trang gallery sử dụng <strong>CSS Grid</strong>. Hãy thay các ảnh bằng ảnh của bạn trong thư mục
+                <code>images/</code>.</p>
+        </section>
+
+        <!-- Grid container: sử dụng grid với ít nhất 2 cột -->
+        <section class="photo-grid">
+            <!-- >= 5 ảnh -->
+            <img src="https://picsum.photos/id/1015/600/400" alt="Ảnh 1 - ví dụ" class="card">
+            <img src="https://picsum.photos/id/1025/600/400" alt="Ảnh 2 - ví dụ" class="card">
+            <img src="https://picsum.photos/id/1035/600/400" alt="Ảnh 3 - ví dụ" class="card">
+            <img src="https://picsum.photos/id/1045/600/400" alt="Ảnh 4 - ví dụ" class="card">
+            <img src="https://picsum.photos/id/1055/600/400" alt="Ảnh 5 - ví dụ" class="card">
+            <img src="https://picsum.photos/id/1065/600/400" alt="Ảnh 6 - ví dụ" class="card">
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>© 2025 — Ví dụ trang</p>
+    </footer>
+</body>
+
+</html>
